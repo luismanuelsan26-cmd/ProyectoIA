@@ -1,0 +1,31 @@
+@startuml
+
+entity "modulos" as modulos{
+    *id_modulo :INT <<PK>>
+    --
+    *nombre_modulo:VARCHAR(50)
+}
+
+entity "usuarios" as usuarios{
+    *id_usuario :INT <<PK>>
+    --
+    *usuario:VARCHAR(50)
+    *correo:VARCHAR(100)
+    *password:VARCHAR(50)
+}
+
+entity "instrucciones" as instrucciones{
+    *id_instruccion :INT <<PK>>
+    *id_modulo :INT <<FK>>
+    *id_usuario :INT <<FK>>
+    --
+    *texto:VARCHAR(100)
+    *mensaje:VARCHAR(50)
+    *descripcion:TEXT
+}
+
+' Relaciones
+modulos ||--|{ instrucciones : "contiene : (1-N)"
+usuarios ||--o{ instrucciones : "publica : (1-N)"
+
+@enduml
