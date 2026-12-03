@@ -17,7 +17,7 @@
         if (idU != null && !idU.isEmpty()) st.setInt(4, Integer.parseInt(idU));
         else st.setNull(4, java.sql.Types.INTEGER);
         st.executeUpdate();
-        response.sendRedirect("index.html");
+        response.sendRedirect("principal.jsp");
     } catch (Exception e) {
         response.sendRedirect("error.html");
     }
