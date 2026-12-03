@@ -9,46 +9,28 @@
 <body>
   <nav>
     <div class="nav-wrap">
-      <div>
+      <div class="container">
       <a href="index.html" class="logo">IA <span>Responsable</span></a>
       <a href="index.html" style="color:#fff;">← Volver</a>
       </div>
     </div>
   </nav>
-
+  <!-- Este es mi inicio de sesion para nuevos usuarios -->
   <div class="caja" style="max-width:400px; margin:55px auto; border-top:4px solid #ff6900;">
     <h3 style="margin-bottom:15px;">Iniciar Sesión</h3>
     <form method="post" action="login.jsp" autocomplete="off" onsubmit="sumarIntento()">
       <label>Usuario o Correo <span class="naranja">*</span></label>
       <input type="text" name="usuario" style="width:100%; margin:6px 0 14px;" required maxlength="100">
-
+     <!-- Aqui se debe escribir la contraseña que se va a usar -->
       <label>Contraseña <span class="naranja">*</span></label>
       <input type="password" name="password" style="width:100%; margin:6px 0 14px;" required maxlength="20">
-
+     <!-- Esto es obligatorio que aparezca y resalte -->
       <small style="color:#666; display:block; margin-bottom:12px;">* Campos obligatorios</small>
       <input type="submit" id="btn-ingresar" class="btn" style="width:100%;" value="Ingresar">
     </form>
-
+        <!-- Este lo puse para que mande al registro -->
     <p id="aviso" style="color:#d32f2f; font-weight:bold; text-align:center; margin-top:10px;"></p>
     <p style="text-align:center; margin-top:12px;">¿No tienes cuenta? <a href="registro.html" class="naranja">Regístrate aquí</a></p>
   </div>
-
-
-  <script>
-    var intentos = Number(sessionStorage.getItem('fallos') || 0);
-    if (intentos >= 3) {
-      document.getElementById('btn-ingresar').disabled = true;
-      document.getElementById('btn-ingresar').style.background = '#999';
-      document.getElementById('aviso').innerText = 'Bloqueado 30 segundos por intentos fallidos.';
-      setTimeout(function() {
-        sessionStorage.setItem('fallos', 0);
-        location.reload();
-      }, 30000);
-    }
-
-    function sumarIntento() {
-      sessionStorage.setItem('fallos', intentos + 1);
-    }
-  </script>
 </body>
 </html>
