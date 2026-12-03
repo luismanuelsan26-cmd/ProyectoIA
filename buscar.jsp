@@ -3,6 +3,7 @@
 <%
     String q = request.getParameter("q") != null ? request.getParameter("q").trim() : "";
     String mod = request.getParameter("mod") != null ? request.getParameter("mod") : "todos";
+    String rutaInicio = (session.getAttribute("ia_user") !=null) ? "principal.jsp" : "index.html";
 %>
 <!DOCTYPE html>
 <html lang="es">
@@ -17,9 +18,9 @@
 
   <nav class="navbar navbar-expand-lg navbar-dark navbar-ia">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="index.html">IA <span class="texto-naranja">RESPONSABLE</span></a>
+      <a class="navbar-brand fw-bold" href="<%= rutaInicio %>">IA <span class="texto-naranja">Responsable</span></a>
       <div class="d-flex align-items-center gap-3">
-        <a href="index.html" class="btn btn-naranja btn-sm">← Volver al Inicio</a>
+        <a href="<%= rutaInicio %>" class="btn btn-naranja btn-sm">← Volver al Inicio</a>
       </div>
     </div>
   </nav>
