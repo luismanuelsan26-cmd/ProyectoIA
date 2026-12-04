@@ -32,5 +32,10 @@
     <p id="aviso" style="color:#d32f2f; font-weight:bold; text-align:center; margin-top:10px;"></p>
     <p style="text-align:center; margin-top:12px;">¿No tienes cuenta? <a href="registro.html" class="naranja">Regístrate aquí</a></p>
   </div>
+
+  <script>
+       if (location.search.includes("error=1")) aviso.textContent = "El usuario o la contraseña es incorrecta";
+  </script>
+
 </body>
 </html>

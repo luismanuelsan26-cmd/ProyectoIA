@@ -18,9 +18,9 @@
 session.setAttribute("ia_id", rs.getInt("id_usuario"));
 response.sendRedirect("principal.jsp");
         } else {
-            response.sendRedirect("login.html");
+            response.sendRedirect("login.html?error=1");
         }
     } catch (Exception e) {
-        response.sendRedirect("error.html");
+        response.sendRedirect("error.html?error=1");
     }
 %>
