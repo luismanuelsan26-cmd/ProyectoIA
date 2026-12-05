@@ -26,7 +26,7 @@
         <a class="nav-link text-white" href="#tips">Tips</a>
         <a class="nav-link text-white" href="#normatividades">Normatividades</a>
         <span class="texto-naranja fw-bold">Hola, <%= usuario %></span>
-        <a href="salir.jsp" class="btn btn-outline-warning btn-sm">Salir</a>
+       <a href="salir.jsp" class="btn btn-outline-warning btn-sm" onclick="return confirm('¿Seguro que quieres cerrar sesión?');">Salir</a>
       </div>
     </div>
   </nav>
@@ -129,6 +129,17 @@
         </div>
       </div>
     </section>
+
+<!-- --------------------------------------------------------------------------------------------------------------------- -->
+    
+    <section class="mt-5 mb-4">
+      <div class="card card-ia p-4 shadow-sm">
+        <h5>Preguntas Frecuentes y Política de Privacidad</h5>
+        <p class="mb-2"><strong>¿Quién puede publicar aportes?</strong> Cualquier usuario registrado puede iniciar sesión y compartir consejos o normativas en la comunidad.</p>
+        <p class="mb-0"><strong>Política de Privacidad:</strong> Los datos proporcionados en el registro (nombre y correo electrónico) se utilizan únicamente para el control de acceso dentro de esta plataforma académica y no se comparten con terceros.</p>
+      </div>
+    </section>
+    
 <!-- --------------------------------------------------------------------------------------------------------------------- -->
   </div>
 
