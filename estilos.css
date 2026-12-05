@@ -1,5 +1,6 @@
 /* Para no confundirme que cosa es cada que */
 * { box-sizing: border-box; font-family: system-ui, sans-serif; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
 body { background: #f5f5f5; color: #16110e; line-height: 1.5; }
 a { text-decoration: none; }
 
