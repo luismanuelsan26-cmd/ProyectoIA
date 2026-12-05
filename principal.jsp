@@ -100,9 +100,9 @@
     <section id="tips" class="mt-5">
       <h3 class="text-center fw-bold mb-3">TIPS Y CONSEJOS</h3>
       <div class="row g-3">
-        <div class="col-md-4"><div class="card card-ia p-3 h-100"><h5 class="texto-naranja">Itera y refina</h5><p>Ajusta tus indicaciones en pasos cortos en lugar de pedir todo en un solo mensaje.</p></div></div>
-        <div class="col-md-4"><div class="card card-ia p-3 h-100"><h5 class="texto-naranja">Verifica los datos</h5><p>Revisa siempre fechas, fuentes o resultados críticos para evitar alucinaciones.</p></div></div>
-        <div class="col-md-4"><div class="card card-ia p-3 h-100"><h5 class="texto-naranja">Define el formato</h5><p>Pide listas, tablas o ejemplos concretos según lo que necesites en cada momento.</p></div></div>
+        <div class="col-md-4"><div class="card card-ia p-3 h-100"><h5>Itera y refina</h5><p>Ajusta tus indicaciones en pasos cortos en lugar de pedir todo en un solo mensaje.</p></div></div>
+        <div class="col-md-4"><div class="card card-ia p-3 h-100"><h5>Verifica los datos</h5><p>Revisa siempre fechas, fuentes o resultados críticos para evitar alucinaciones.</p></div></div>
+        <div class="col-md-4"><div class="card card-ia p-3 h-100"><h5>Define el formato</h5><p>Pide listas, tablas o ejemplos concretos según lo que necesites en cada momento.</p></div></div>
       </div>
     </section>
 <!-- --------------------------------------------------------------------------------------------------------------------- Este es mi apartado de las Normatividades que se deben considerar -->
@@ -111,20 +111,17 @@
       <div class="row g-3">
         <div class="col-md-4">
           <div class="card card-ia p-3 h-100">
-            <h5>Privacidad y datos</h5>
-            <p>No debes compartir contraseñas, los datos personales sensibles ni información confidencial, ni tuya, ni de los demas.</p>
+            <h5>Privacidad y datos</h5><p>No debes compartir contraseñas, los datos personales sensibles ni información confidencial, ni tuya, ni de los demas.</p>
           </div>
         </div>
         <div class="col-md-4">
           <div class="card card-ia p-3 h-100">
-            <h5>Uso responsable y con respeto</h5>
-            <p>Respeta derechos de autor, políticas institucionales y declara el apoyo de IA cuando aplique.</p>
+            <h5>Uso responsable y con respeto</h5><p>Respeta derechos de autor, políticas institucionales y declara el apoyo de IA cuando aplique.</p>
           </div>
         </div>
         <div class="col-md-4">
           <div class="card card-ia p-3 h-100">
-            <h5>Seguridad y control</h5>
-            <p>Evalúa riesgos antes de automatizar decisiones o conectar sistemas externos.</p>
+            <h5>Seguridad y control</h5><p>Evalúa riesgos antes de automatizar decisiones o conectar sistemas externos.</p>
           </div>
         </div>
       </div>
@@ -139,7 +136,7 @@
         <p class="mb-0"><strong>Política de Privacidad:</strong> Los datos proporcionados en el registro (nombre y correo electrónico) se utilizan únicamente para el control de acceso dentro de esta plataforma académica y no se comparten con terceros.</p>
       </div>
     </section>
-    
+
 <!-- --------------------------------------------------------------------------------------------------------------------- -->
   </div>
 
