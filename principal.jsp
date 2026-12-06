@@ -78,7 +78,7 @@
             </select>
           </div>
           <div class="col-md-4">
-            <input type="text" name="descripcion" class="form-control" placeholder="Consejo breve... *" required>
+            <input type="text" name="descripcion" class="form-control" placeholder="Consejo breve... *" maxlength="500" oninput="if(this.value.length>=500) alert('Este campo está limitado a 500 caracteres');" required>
           </div>
           <div class="col-md-2">
             <input type="submit" class="btn btn-naranja w-100" value="Publicar">
