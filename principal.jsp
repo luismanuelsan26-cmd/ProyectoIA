@@ -2,6 +2,7 @@
 <%
     String usuario = (String) session.getAttribute("ia_user");
     Integer idUsuario = (Integer) session.getAttribute("ia_id");
+    session.setMaxInactiveInterval(600);
     if (usuario == null) {
         response.sendRedirect("login.html");
      
@@ -16,7 +17,7 @@
   <link rel="stylesheet" href="bootstrap.min.css">
   <link rel="stylesheet" href="estilos.css">
 </head>
-<body>
+<body oncontextmenu="return false;">
 <!-- --------------------------------------------------------------------------------------------------------------------- -->
   <nav class="navbar navbar-expand-lg navbar-dark navbar-ia">
     <div class="container">
