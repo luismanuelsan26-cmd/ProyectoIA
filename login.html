@@ -31,8 +31,13 @@
   </div>
 
   <script>
-       if (location.search.includes("error=1")) aviso.textContent = "El usuario o la contraseña es incorrecta";
+    if (location.search.includes("error=1")) {
+      aviso.textContent = "El usuario o la contraseña es incorrecta";
+      document.querySelector('[name="usuario"]').value = sessionStorage.getItem("ultimo_user") || "";
+    }
+    document.querySelector("form").onsubmit = () => sessionStorage.setItem("ultimo_user", document.querySelector('[name="usuario"]').value);
   </script>
+
 
 </body>
 </html>
